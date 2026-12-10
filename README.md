@@ -129,12 +129,13 @@ Built at Hybrid Tech Solution: a Next.js + TypeScript app with Firebase auth, a 
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=Vivekkharnotia&show_icons=true&hide_border=true&bg_color=070707&title_color=ff4d1f&icon_color=ff4d1f&text_color=c9d1d9&rank_icon=github&include_all_commits=true" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vivekkharnotia&layout=donut&hide_border=true&bg_color=070707&title_color=ff4d1f&text_color=c9d1d9&langs_count=6" height="165" alt="Top languages" />
+<img src="profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="Profile details and contributions" />
+
+<img src="profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="GitHub stats" />
+<img src="profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%" alt="Repos per language" />
 
 <img src="https://streak-stats.demolab.com?user=Vivekkharnotia&theme=dark&background=070707&border=070707&ring=FF4D1F&fire=FF4D1F&currStreakLabel=FF4D1F&sideLabels=C9D1D9&dates=7A7A80&currStreakNum=F3F1EC&sideNums=F3F1EC&hide_border=true" width="100%" alt="Contribution streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vivekkharnotia&bg_color=070707&color=c9d1d9&line=ff4d1f&point=f3f1ec&area=true&area_color=ff4d1f&hide_border=true&title_color=ff4d1f" width="100%" alt="Activity graph" />
 
 </div>
 
