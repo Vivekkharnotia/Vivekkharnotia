@@ -54,11 +54,11 @@
 
 `01 // RAG · DOCUMENT INTELLIGENCE`
 ### [ChatPDF](https://github.com/Vivekkharnotia/ChatPDF)
-Chat with PDFs in English or Arabic, including scans and tables. Hybrid **FAISS + BM25** retrieval fused with RRF, an evidence floor, streamed answers with **page-level citations**, and 5 LLM backends including fully offline Ollama.
+Chat with PDFs in English or Arabic, including scans and tables, with **page-level citations**. Evaluated in CI on 69 labelled questions: **95.9% correct answers, 100% correct citations, 100% of unanswerable questions refused**. The evaluation caught and fixed four real bugs.
 
-`Python` `Streamlit` `FAISS` `BM25` `BGE-M3` `Ollama`
+`Python` `Streamlit` `FAISS` `BGE-M3` `Groq` `Ollama`
 
-**[→ INSPECT REPOSITORY](https://github.com/Vivekkharnotia/ChatPDF)**
+**[→ LIVE DEMO](https://vivek-chatpdf.streamlit.app)** · **[→ INSPECT REPOSITORY](https://github.com/Vivekkharnotia/ChatPDF)**
 
 </td>
 <td width="50%" valign="top">
@@ -82,11 +82,11 @@ A CNN face-mask detector trained on Gaussian- and motion-blurred, noisy copies o
 
 `03 // MLOPS · CI/CD`
 ### [Snippet API](https://github.com/Vivekkharnotia/devops-cicd-project)
-A Flask REST API with a hash-map tag index, containerised with **Docker**. **GitHub Actions** builds it on every push and deployed it to AWS EC2 over SSH.
+A Flask + SQLite REST API behind a gated **GitHub Actions** pipeline: lint, 19 tests (98% coverage), Docker build, container smoke test and **Trivy** scan. Then it publishes to GHCR, deploys to **Render**, and verifies the live site serves the new commit.
 
-`Flask` `Docker` `GitHub Actions` `AWS EC2`
+`Flask` `SQLite` `Docker` `GitHub Actions` `Trivy` `Render`
 
-**[→ INSPECT REPOSITORY](https://github.com/Vivekkharnotia/devops-cicd-project)**
+**[→ LIVE API](https://snippet-api-vivek.onrender.com)** · **[→ INSPECT REPOSITORY](https://github.com/Vivekkharnotia/devops-cicd-project)**
 
 </td>
 <td width="50%" valign="top">
