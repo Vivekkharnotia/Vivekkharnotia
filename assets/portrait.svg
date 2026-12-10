@@ -3,7 +3,7 @@
 text{font:6px 'Courier New',Courier,monospace;white-space:pre}
 .s0{fill:#4d4d4d}.s1{fill:#707070}.s2{fill:#949494}.s3{fill:#b8b8b8}.s4{fill:#dcdcdc}.s5{fill:#ffffff}
 .a{animation:fl 4s infinite}
-.g{fill:#ff4d1f;opacity:0;animation:gl 4s infinite}.g tspan{fill:#ff4d1f}
+.g{fill:#19c3e6;opacity:0;animation:gl 4s infinite}.g tspan{fill:#19c3e6}
 .sc{animation:sc 3.2s linear infinite}
 .rv{animation:rv 2.2s ease-out both}
 @keyframes fl{0%,46%,48%,82%,84%,100%{opacity:1}47%{opacity:.5}83%{opacity:.75}}

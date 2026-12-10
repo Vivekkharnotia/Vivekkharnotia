@@ -2,7 +2,7 @@
 
 <img src="assets/hero.svg" width="100%" alt="VIVEK.EXE: AI/ML Engineer. I turn data into shipped AI systems." />
 
-<a href="https://vivekkharnotia.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-vivekkharnotia.github.io-ff4d1f?style=for-the-badge&labelColor=070707" alt="Portfolio" /></a>
+<a href="https://vivekkharnotia.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-vivekkharnotia.github.io-19c3e6?style=for-the-badge&labelColor=070707" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/vivek-kharnotia-ba0171283/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-f3f1ec?style=for-the-badge&logo=linkedin&logoColor=f3f1ec&labelColor=070707&color=2a2a30" alt="LinkedIn" /></a>
 <a href="mailto:vivekkharnotia123@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY_HELLO-f3f1ec?style=for-the-badge&logo=gmail&logoColor=f3f1ec&labelColor=070707&color=2a2a30" alt="Email" /></a>
 
@@ -123,7 +123,7 @@ Built at Hybrid Tech Solution: a Next.js + TypeScript app with Firebase auth, a 
 
 <div align="center">
 
-<img src="https://img.shields.io/github/followers/Vivekkharnotia?label=FOLLOWERS&style=for-the-badge&labelColor=070707&color=ff4d1f" alt="Followers" />
+<img src="https://img.shields.io/github/followers/Vivekkharnotia?label=FOLLOWERS&style=for-the-badge&labelColor=070707&color=19c3e6" alt="Followers" />
 <img src="https://img.shields.io/github/stars/Vivekkharnotia?affiliations=OWNER&label=TOTAL%20STARS&style=for-the-badge&labelColor=070707&color=f3f1ec" alt="Stars" />
 <img src="https://komarev.com/ghpvc/?username=Vivekkharnotia&label=PROFILE%20VIEWS&style=for-the-badge&labelColor=070707&color=3ee08f" alt="Profile views" />
 
@@ -134,7 +134,7 @@ Built at Hybrid Tech Solution: a Next.js + TypeScript app with Firebase auth, a 
 <img src="profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="GitHub stats" />
 <img src="profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%" alt="Repos per language" />
 
-<img src="https://streak-stats.demolab.com?user=Vivekkharnotia&theme=dark&background=070707&border=070707&ring=FF4D1F&fire=FF4D1F&currStreakLabel=FF4D1F&sideLabels=C9D1D9&dates=7A7A80&currStreakNum=F3F1EC&sideNums=F3F1EC&hide_border=true" width="100%" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com?user=Vivekkharnotia&theme=dark&background=070707&border=070707&ring=19c3e6&fire=19c3e6&currStreakLabel=19c3e6&sideLabels=C9D1D9&dates=7A7A80&currStreakNum=F3F1EC&sideNums=F3F1EC&hide_border=true" width="100%" alt="Contribution streak" />
 
 
 </div>
@@ -151,11 +151,11 @@ Built at Hybrid Tech Solution: a Next.js + TypeScript app with Firebase auth, a 
 
 <div align="center">
 
-<a href="https://vivekkharnotia.github.io"><img src="https://img.shields.io/badge/%3E_OPEN-PORTFOLIO-ff4d1f?style=for-the-badge&labelColor=070707" alt="Open portfolio" /></a>
+<a href="https://vivekkharnotia.github.io"><img src="https://img.shields.io/badge/%3E_OPEN-PORTFOLIO-19c3e6?style=for-the-badge&labelColor=070707" alt="Open portfolio" /></a>
 <a href="mailto:vivekkharnotia123@gmail.com"><img src="https://img.shields.io/badge/%3E_SEND-EMAIL-f3f1ec?style=for-the-badge&labelColor=070707&color=2a2a30" alt="Send email" /></a>
 <a href="https://www.linkedin.com/in/vivek-kharnotia-ba0171283/"><img src="https://img.shields.io/badge/%3E_CONNECT-LINKEDIN-f3f1ec?style=for-the-badge&labelColor=070707&color=2a2a30" alt="LinkedIn" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:070707,50:ff4d1f,100:070707&height=4&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:070707,50:19c3e6,100:070707&height=4&section=footer" width="100%" alt="" />
 
 <sub><code>SYS // END OF TRANSMISSION · auto-updated daily by GitHub Actions</code></sub>
 
