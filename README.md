@@ -147,14 +147,16 @@ Built at Hybrid Tech Solution: a Next.js + TypeScript app with Firebase auth, a 
   <img src="https://raw.githubusercontent.com/Vivekkharnotia/Vivekkharnotia/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
 </picture>
 
-<img src="assets/sec6.svg" width="100%" alt="SEC.06 // Open channel: let's build." />
+<img src="assets/footer.svg" width="100%" alt="SEC.06 // Open channel: ping vivek" />
 
-```text
-> ping vivek
-  portfolio  →  https://vivekkharnotia.github.io
-  email      →  vivekkharnotia123@gmail.com
-  linkedin   →  linkedin.com/in/vivek-kharnotia-ba0171283
-  reply      →  usually within a day ✓
-```
+<div align="center">
 
-<div align="center"><sub>SYS // built with SVG, GIFs and a little terminal magic · updated daily by GitHub Actions</sub></div>
+<a href="https://vivekkharnotia.github.io"><img src="https://img.shields.io/badge/%3E_OPEN-PORTFOLIO-ff4d1f?style=for-the-badge&labelColor=070707" alt="Open portfolio" /></a>
+<a href="mailto:vivekkharnotia123@gmail.com"><img src="https://img.shields.io/badge/%3E_SEND-EMAIL-f3f1ec?style=for-the-badge&labelColor=070707&color=2a2a30" alt="Send email" /></a>
+<a href="https://www.linkedin.com/in/vivek-kharnotia-ba0171283/"><img src="https://img.shields.io/badge/%3E_CONNECT-LINKEDIN-f3f1ec?style=for-the-badge&labelColor=070707&color=2a2a30" alt="LinkedIn" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:070707,50:ff4d1f,100:070707&height=4&section=footer" width="100%" alt="" />
+
+<sub><code>SYS // END OF TRANSMISSION · auto-updated daily by GitHub Actions</code></sub>
+
+</div>
