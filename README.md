@@ -1,7 +1,7 @@
 <!-- Header -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:7dd3fc&height=230&section=header&text=Vivek%20Kharnotia&fontSize=52&fontColor=7dd3fc&animation=twinkling&fontAlignY=36&desc=Entry-Level%20Software%20Developer%20%7C%20Python%20%26%20AI%2FML%20Enthusiast&descSize=18&descAlignY=58&descColor=c9d1d9" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:7dd3fc&height=230&section=header&text=Vivek%20Kharnotia&fontSize=52&fontColor=7dd3fc&animation=twinkling&fontAlignY=36&desc=AI%2FML%20Engineer%20%7C%20RAG%20%C2%B7%20Computer%20Vision%20%C2%B7%20MLOps&descSize=18&descAlignY=58&descColor=c9d1d9" width="100%" alt="header" />
 
 <a href="https://github.com/Vivekkharnotia">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=7DD3FC&center=true&vCenter=true&width=700&lines=M.Tech+in+AI+%26+ML+%40+Lovely+Professional+University;Building+RAG+systems+with+hybrid+retrieval+%2B+FAISS;Shipping+Flask+APIs+with+Docker+%26+GitHub+Actions+CI%2FCD;Training+CNNs+that+stay+robust+on+noisy+images" alt="Typing SVG" />
@@ -9,6 +9,7 @@
 
 <br/><br/>
 
+<a href="https://vivekkharnotia.github.io"><img src="https://img.shields.io/badge/Portfolio-vivekkharnotia.github.io-ff4d1f?style=for-the-badge&labelColor=0d1117" alt="Portfolio" /></a>
 <img src="https://komarev.com/ghpvc/?username=Vivekkharnotia&label=PROFILE+VIEWS&color=7dd3fc&style=for-the-badge&labelColor=0d1117" alt="Profile views" />
 <a href="https://github.com/Vivekkharnotia?tab=followers">
   <img src="https://img.shields.io/github/followers/Vivekkharnotia?label=FOLLOWERS&style=for-the-badge&logo=github&logoColor=7dd3fc&color=7dd3fc&labelColor=0d1117" alt="Followers" />
@@ -22,7 +23,8 @@
 
 ```typescript
 const vivek = {
-  title: "Entry-Level Software Developer | Python & AI/ML Enthusiast",
+  title: "AI/ML Engineer | RAG · Computer Vision · MLOps",
+  portfolio: "https://vivekkharnotia.github.io",
   education: "M.Tech in AI & ML @ Lovely Professional University",
   stack: {
     languages: ["Python", "C++", "C"],
@@ -165,6 +167,9 @@ A CNN-based face mask detection model reaching **97.02% test accuracy**, made mo
 
 <div align="center">
 
+<a href="https://vivekkharnotia.github.io">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-0d1117?style=for-the-badge&logo=googlechrome&logoColor=7dd3fc&labelColor=0d1117&color=7dd3fc" alt="Portfolio" />
+</a>
 <a href="https://www.linkedin.com/in/vivek-kharnotia-ba0171283/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=7dd3fc&labelColor=0d1117&color=7dd3fc" alt="LinkedIn" />
 </a>
