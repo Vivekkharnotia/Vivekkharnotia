@@ -24,8 +24,8 @@
 
 > cat focus.txt
   [■■■■■■■■■■] Retrieval-augmented generation
+  [■■■■■■■■■□] MLOps + AI agents that fix models
   [■■■■■■■■□□] Computer vision on messy data
-  [■■■■■■■□□□] MLOps: Docker, CI/CD, cloud
 
 > cat principles.txt
   01  measure before you trust a model
@@ -48,11 +48,28 @@
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+<a href="https://fraudpilot.onrender.com"><img src="https://raw.githubusercontent.com/Vivekkharnotia/fraudpilot/main/docs/demo.gif" width="100%" alt="FraudPilot live demo: payments scored, the monitor raises an alert, the AI agent diagnoses the cause" /></a>
+
+`01 // MLOPS · AI AGENT · FEATURED`
+### [FraudPilot: fraud detection that fixes itself](https://github.com/Vivekkharnotia/fraudpilot)
+A payment fraud model that watches itself. When fraud changes or a data feed breaks, the monitor raises an alert, a **LangGraph AI agent** works out why through MCP tools, and an approved GitHub issue **retrains or rolls back** the model. A new model ships only if it beats the old one.
+
+**New-fraud recall 25% → 88%** after a self-healing retrain · **agent 27/27 correct** vs 12/27 for a rule · **0.997 ROC-AUC** with reasons on every flag · **0 failed requests** in a Kubernetes rolling update
+
+`scikit-learn` `MLflow` `DVC` `Evidently` `LangGraph` `MCP` `FastAPI` `Docker` `Kubernetes` `GitHub Actions` `Prometheus` `Grafana`
+
+**[→ LIVE 3D DEMO](https://fraudpilot.onrender.com)** · **[→ TRY THE API](https://fraudpilot.onrender.com/docs)** · **[→ INSPECT REPOSITORY](https://github.com/Vivekkharnotia/fraudpilot)**
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/Vivekkharnotia/ChatPDF"><img src="https://raw.githubusercontent.com/Vivekkharnotia/ChatPDF/main/docs/demo.gif" width="100%" alt="ChatPDF demo" /></a>
 
-`01 // RAG · DOCUMENT INTELLIGENCE`
+`02 // RAG · DOCUMENT INTELLIGENCE`
 ### [ChatPDF](https://github.com/Vivekkharnotia/ChatPDF)
 Chat with PDFs in English or Arabic, including scans and tables, with **page-level citations**. Evaluated in CI on 69 labelled questions: **95.9% correct answers, 100% correct citations, 100% of unanswerable questions refused**. The evaluation caught and fixed four real bugs.
 
@@ -65,7 +82,7 @@ Chat with PDFs in English or Arabic, including scans and tables, with **page-lev
 
 <a href="https://github.com/Vivekkharnotia/FaceMask-Detection-with-noised-images"><img src="assets/masknet.gif" width="100%" alt="MaskNet training augmentations" /></a>
 
-`02 // COMPUTER VISION · ROBUSTNESS`
+`03 // COMPUTER VISION · ROBUSTNESS`
 ### [MaskNet](https://github.com/Vivekkharnotia/FaceMask-Detection-with-noised-images)
 A CNN face-mask detector trained on Gaussian- and motion-blurred, noisy copies of every image. **97.02 % accuracy · 96.99 % precision · 97.14 % recall**, plus a real-time webcam mode with enhancement.
 
@@ -80,7 +97,7 @@ A CNN face-mask detector trained on Gaussian- and motion-blurred, noisy copies o
 
 <a href="https://github.com/Vivekkharnotia/devops-cicd-project"><img src="assets/snippet.svg" width="100%" alt="Snippet API terminal" /></a>
 
-`03 // MLOPS · CI/CD`
+`04 // MLOPS · CI/CD`
 ### [Snippet API](https://github.com/Vivekkharnotia/devops-cicd-project)
 A Flask + SQLite REST API behind a gated **GitHub Actions** pipeline: lint, 19 tests (98% coverage), Docker build, container smoke test and **Trivy** scan. Then it publishes to GHCR, deploys to **Render**, and verifies the live site serves the new commit.
 
@@ -93,7 +110,7 @@ A Flask + SQLite REST API behind a gated **GitHub Actions** pipeline: lint, 19 t
 
 <a href="https://github.com/Vivekkharnotia/LibraryManagementSystem"><img src="assets/library.svg" width="100%" alt="Library QR issue flow" /></a>
 
-`04 // FULL-STACK · INTERNSHIP`
+`05 // FULL-STACK · INTERNSHIP`
 ### [Library System](https://github.com/Vivekkharnotia/LibraryManagementSystem)
 Built at Hybrid Tech Solution: a Next.js + TypeScript app with Firebase auth, a Firestore catalogue, **QR-code book issuing** and borrowing history.
 
@@ -114,6 +131,7 @@ Built at Hybrid Tech Solution: a Next.js + TypeScript app with Firebase auth, a 
 | **Languages** | <img src="https://skillicons.dev/icons?i=python,cpp,c&theme=dark" height="34" alt="Python, C++, C" /> |
 | **ML / DL** | <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv&theme=dark" height="34" alt="TensorFlow, scikit-learn, OpenCV" /> &nbsp;`Keras` `CNNs` `NLP` |
 | **GenAI** | `RAG` `LLMs` `Ollama` `FAISS` `BM25` `Embeddings` `Reranking` |
+| **MLOps & agents** | <img src="https://skillicons.dev/icons?i=kubernetes,grafana,prometheus,fastapi&theme=dark" height="34" alt="Kubernetes, Grafana, Prometheus, FastAPI" /> &nbsp;`MLflow` `DVC` `Evidently` `LangGraph` `MCP` |
 | **Data** | `NumPy` `Pandas` `Matplotlib` `PyMuPDF` |
 | **Ship** | <img src="https://skillicons.dev/icons?i=flask,docker,githubactions,aws,git&theme=dark" height="34" alt="Flask, Docker, GitHub Actions, AWS, Git" /> &nbsp;`Streamlit` |
 
