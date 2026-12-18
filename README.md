@@ -56,7 +56,7 @@
 ### [FraudPilot: fraud detection that fixes itself](https://github.com/Vivekkharnotia/fraudpilot)
 A payment fraud model that watches itself. When fraud changes or a data feed breaks, the monitor raises an alert, a **LangGraph AI agent** works out why through MCP tools, and an approved GitHub issue **retrains or rolls back** the model. A new model ships only if it beats the old one.
 
-**New-fraud recall 25% → 88%** after a self-healing retrain · **agent 27/27 correct** vs 12/27 for a rule · **0.997 ROC-AUC** with reasons on every flag · **0 failed requests** in a Kubernetes rolling update
+**New-fraud recall 25% → 88%** after a self-healing retrain · **agent 45/45 correct** vs 22/45 for a rule · **0.997 ROC-AUC** with reasons on every flag · **0 failed requests** in a Kubernetes rolling update
 
 `scikit-learn` `MLflow` `DVC` `Evidently` `LangGraph` `MCP` `FastAPI` `Docker` `Kubernetes` `GitHub Actions` `Prometheus` `Grafana`
 
