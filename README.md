@@ -20,7 +20,7 @@
 > whoami
   Vivek Kharnotia · AI/ML Engineer
   M.Tech AI & ML @ Lovely Professional University
-  B.Tech CSE @ L.D. College of Engineering
+  B.E. Computer Engineering @ L.D. College of Engineering (CGPA 7.40)
 
 > cat focus.txt
   [■■■■■■■■■■] Retrieval-augmented generation
